@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Ícono de notificación: recibo blanco (Android lo pinta del color del sistema) -->
+    <path android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M5,2 H19 V22 L17,20.5 L15,22 L13,20.5 L11,22 L9,20.5 L7,22 L5,20.5 Z M8,7 V9 H16 V7 Z M8,11 V13 H14 V11 Z" />
+</vector>

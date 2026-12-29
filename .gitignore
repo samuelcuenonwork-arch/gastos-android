@@ -1,0 +1,10 @@
+*.iml
+*.keystore
+.DS_Store
+.gradle/
+.idea/
+.kotlin/
+build/
+google-services.json
+local.properties
+respaldos/

@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Recibo con borde de sierra -->
+    <path android:fillColor="#C8F169"
+        android:pathData="M38,28 H70 A4,4 0 0 1 74,32 V80 L69,76 L64,80 L59,76 L54,80 L49,76 L44,80 L39,76 L34,80 V32 A4,4 0 0 1 38,28 Z" />
+    <path android:fillColor="#111317" android:pathData="M42,38 h24 v4 h-24 z" />
+    <path android:fillColor="#111317" android:pathData="M42,47 h16 v4 h-16 z" />
+    <path android:fillColor="#111317" android:pathData="M42,61 h10 v6 h-10 z" />
+    <path android:fillColor="#111317" android:pathData="M56,61 h10 v6 h-10 z" />
+</vector>
